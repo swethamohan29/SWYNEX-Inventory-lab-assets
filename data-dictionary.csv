@@ -1,0 +1,7 @@
+field,example,meaning_or_unit,field,example,field
+event_id,EVENT-0001,Synthetic identifier; preserve as text,event_id,EVENT-0002,event_id
+asset,LAB-02,Asset; fictional practice value,asset,LAB-03,asset
+service,Installation,Service; fictional practice value,service,Installation,service
+severity,low,Severity; fictional practice value,severity,low,severity
+event_type,access_denied,Event type; fictional practice value,event_type,access_denied,event_type
+decision,allow,Decision; fictional practice value,decision,allow,decision
